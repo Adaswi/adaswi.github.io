@@ -228,6 +228,34 @@
                 "name": "Work",
                 "color": "#90ff9b"
             }
+        ],
+        "2026-11-23": [
+            {
+                "start": "08:00",
+                "end": "12:00",
+                "name": "School",
+                "color": "#fb6666"
+            },
+            {
+                "start": "12:15",
+                "end": "16:30",
+                "name": "Work",
+                "color": "#90ff9b"
+            }
+        ],
+        "2026-11-24": [
+            {
+                "start": "10:00",
+                "end": "15:30",
+                "name": "School",
+                "color": "#fb6666"
+            },
+            {
+                "start": "15:45",
+                "end": "19:00",
+                "name": "Work",
+                "color": "#90ff9b"
+            }
         ]
     }
 }
