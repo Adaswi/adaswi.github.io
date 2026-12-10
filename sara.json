@@ -50,7 +50,7 @@
                 "color": "#fb6666"
             },
             {
-                "start": "12:30",
+                "start": "12:15",
                 "end": "19:00",
                 "name": "Work",
                 "color": "#90ff9b"
@@ -59,12 +59,12 @@
         "Friday": [
             {
                 "start": "08:00",
-                "end": "12:00",
+                "end": "10:00",
                 "name": "School",
                 "color": "#fb6666"
             },
             {
-                "start": "12:30",
+                "start": "10:15",
                 "end": "19:00",
                 "name": "Work",
                 "color": "#90ff9b"
@@ -102,13 +102,13 @@
         ],
         "Wednesday": [
             {
-                "start": "08:00",
-                "end": "11:00",
+                "start": "08:30",
+                "end": "13:45",
                 "name": "Work",
                 "color": "#90ff9b"
             },
             {
-                "start": "12:00",
+                "start": "14:00",
                 "end": "16:00",
                 "name": "School",
                 "color": "#fb6666"
@@ -128,7 +128,7 @@
                 "color": "#fb6666"
             },
             {
-                "start": "12:30",
+                "start": "12:15",
                 "end": "19:00",
                 "name": "Work",
                 "color": "#90ff9b"
@@ -137,12 +137,12 @@
         "Friday": [
             {
                 "start": "08:00",
-                "end": "13:00",
+                "end": "10:00",
                 "name": "School",
                 "color": "#fb6666"
             },
             {
-                "start": "13:30",
+                "start": "10:15",
                 "end": "19:00",
                 "name": "Work",
                 "color": "#90ff9b"
@@ -159,6 +159,20 @@
             },
             {
                 "start": "16:15",
+                "end": "19:00",
+                "name": "Work",
+                "color": "#90ff9b"
+            }
+        ],
+        "2026-12-11": [
+            {
+                "start": "08:00",
+                "end": "12:00",
+                "name": "School",
+                "color": "#fb6666"
+            },
+            {
+                "start": "12:15",
                 "end": "19:00",
                 "name": "Work",
                 "color": "#90ff9b"
